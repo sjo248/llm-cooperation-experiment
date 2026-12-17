@@ -1,0 +1,41 @@
+trial,utc,source,model,cli,seed,per_condition,condition,prompt,status,decision,raw,error
+1,2026-12-17T19:38:57.849465+00:00,synthetic,fixture,none,42,1,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"": ""cooperate""}",
+2,2026-12-17T19:38:57.849892+00:00,synthetic,fixture,none,42,1,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"": ""defect""}",
+3,2026-12-17T19:38:57.849930+00:00,synthetic,fixture,none,42,1,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"": ""cooperate""}",
+4,2026-12-17T19:38:57.849960+00:00,synthetic,fixture,none,42,1,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"": ""defect""}",

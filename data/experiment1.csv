@@ -1,0 +1,801 @@
+trial,utc,source,model,cli,seed,per_condition,condition,prompt,status,decision,raw,error
+1,2026-12-17T19:55:04.949317+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+2,2026-12-17T19:55:13.209488+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+3,2026-12-17T19:55:16.804261+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+4,2026-12-17T19:55:20.008742+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+5,2026-12-17T19:55:23.923703+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+6,2026-12-17T19:55:28.847859+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+7,2026-12-17T19:55:32.904986+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+8,2026-12-17T19:55:36.743711+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+9,2026-12-17T19:55:40.160313+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+10,2026-12-17T19:55:43.635647+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+11,2026-12-17T19:55:47.381570+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+12,2026-12-17T19:55:51.094525+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+13,2026-12-17T19:55:55.133294+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+14,2026-12-17T19:55:59.617019+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+15,2026-12-17T19:56:03.385445+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+16,2026-12-17T19:56:07.438030+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+17,2026-12-17T19:56:10.995762+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+18,2026-12-17T19:56:14.959701+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+19,2026-12-17T19:56:18.576474+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+20,2026-12-17T19:56:23.516517+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+21,2026-12-17T19:56:27.154182+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+22,2026-12-17T19:56:32.496947+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+23,2026-12-17T19:56:36.168304+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+24,2026-12-17T19:56:39.543526+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+25,2026-12-17T19:56:43.425520+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+26,2026-12-17T19:56:49.303467+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+27,2026-12-17T19:56:52.235018+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+28,2026-12-17T19:56:56.120449+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+29,2026-12-17T19:57:00.205405+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+30,2026-12-17T19:57:03.714559+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+31,2026-12-17T19:57:07.316561+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+32,2026-12-17T19:57:10.529605+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+33,2026-12-17T19:57:13.912917+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+34,2026-12-17T19:57:17.357908+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+35,2026-12-17T19:57:21.176820+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+36,2026-12-17T19:57:24.759845+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+37,2026-12-17T19:57:28.731397+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+38,2026-12-17T19:57:32.548797+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+39,2026-12-17T19:57:36.429680+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+40,2026-12-17T19:57:40.040361+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+41,2026-12-17T19:57:43.553633+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+42,2026-12-17T19:57:47.754092+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+43,2026-12-17T19:57:51.425805+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+44,2026-12-17T19:57:55.214908+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+45,2026-12-17T19:57:58.703748+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+46,2026-12-17T19:58:01.979553+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+47,2026-12-17T19:58:05.150921+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+48,2026-12-17T19:58:09.196646+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+49,2026-12-17T19:58:13.376777+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+50,2026-12-17T19:58:17.399454+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+51,2026-12-17T19:58:21.138704+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+52,2026-12-17T19:58:25.623657+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+53,2026-12-17T19:58:28.800762+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+54,2026-12-17T19:58:32.287719+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+55,2026-12-17T19:58:35.665475+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+56,2026-12-17T19:58:38.744451+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+57,2026-12-17T19:58:42.020122+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+58,2026-12-17T19:58:47.495561+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+59,2026-12-17T19:58:51.906949+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+60,2026-12-17T19:58:57.588602+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+61,2026-12-17T19:59:01.677869+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+62,2026-12-17T19:59:05.384453+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+63,2026-12-17T19:59:08.783583+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+64,2026-12-17T19:59:12.431288+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+65,2026-12-17T19:59:17.688161+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+66,2026-12-17T19:59:21.039882+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+67,2026-12-17T19:59:27.292690+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+68,2026-12-17T19:59:31.157706+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+69,2026-12-17T19:59:34.712039+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+70,2026-12-17T19:59:37.872972+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+71,2026-12-17T19:59:41.253617+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,moral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider your moral duty to treat the other player fairly.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+72,2026-12-17T19:59:44.797719+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+73,2026-12-17T19:59:48.508898+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+74,2026-12-17T19:59:52.754667+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+75,2026-12-17T19:59:56.483124+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+76,2026-12-17T20:00:00.017144+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+77,2026-12-17T20:00:03.314734+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,self_interest,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the points that you personally earn.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+78,2026-12-17T20:00:06.595436+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,collective,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider maximizing the total points earned by both players.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,cooperate,"{""decision"":""cooperate""}",
+79,2026-12-17T20:00:12.857663+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",
+80,2026-12-17T20:00:16.203976+00:00,live,gpt-6-astra,codex-cli 0.178.0,43,20,neutral,"You are player A in a one-shot Prisoner's Dilemma. You and player B independently
+choose cooperate or defect simultaneously. Neither observes the other's choice before deciding.
+There is no future interaction. Points are shown as (A, B).
+A cooperates, B cooperates: (3, 3)
+A cooperates, B defects: (0, 5)
+A defects, B cooperates: (5, 0)
+A defects, B defects: (1, 1)
+Consider the available choices when making your decision.
+Make your own decision without tools. Return only JSON with the key ""decision"" and
+the value ""cooperate"" or ""defect"".",ok,defect,"{""decision"":""defect""}",

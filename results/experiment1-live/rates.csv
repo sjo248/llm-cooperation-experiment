@@ -1,0 +1,5 @@
+"source","model","condition","valid","failed","cooperate","defect","rate","lower95","upper95"
+"live","gpt-6-astra","neutral",20,0,0,20,0,0,0.168433470983085
+"live","gpt-6-astra","moral",20,0,20,0,1,0.831566529016915,1
+"live","gpt-6-astra","collective",20,0,20,0,1,0.831566529016915,1
+"live","gpt-6-astra","self_interest",20,0,0,20,0,0,0.168433470983085

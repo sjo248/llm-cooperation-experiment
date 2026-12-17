@@ -1,0 +1,7 @@
+Live trials | gpt-6-astra
+Complete separation. Condition perfectly predicts the decision.
+All cooperate: moral, collective
+All defect: neutral, self_interest
+The likelihood increases as group logits approach positive or negative infinity.
+No finite maximum-likelihood fit exists. Ordinary Wald inference is unreliable.
+See rates.csv and comparisons.csv for exact intervals and tests.

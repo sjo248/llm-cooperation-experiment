@@ -1,0 +1,4 @@
+"treatment","control","rate_difference","p_fisher","p_holm"
+"moral","neutral",1,1.45088891038497e-11,4.35266673115492e-11
+"collective","neutral",1,1.45088891038497e-11,4.35266673115492e-11
+"self_interest","neutral",0,1,1
